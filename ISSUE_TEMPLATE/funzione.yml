@@ -1,0 +1,14 @@
+name: Richiesta di una funzione
+description: Proponi un'opzione o un comportamento nuovo.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema da risolvere
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta

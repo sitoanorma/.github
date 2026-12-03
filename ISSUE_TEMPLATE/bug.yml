@@ -1,0 +1,28 @@
+name: Segnalazione di un problema
+description: Qualcosa non funziona come descritto nella documentazione.
+labels: [bug]
+body:
+  - type: input
+    id: versione
+    attributes:
+      label: Versione del pacchetto
+      placeholder: es. 0.21.0
+    validations:
+      required: true
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: Cosa succede
+      description: Cosa ti aspettavi e cosa succede invece.
+    validations:
+      required: true
+  - type: textarea
+    id: riprodurre
+    attributes:
+      label: Come riprodurlo
+      description: Configurazione, codice minimo o indirizzo di una pagina di prova.
+  - type: input
+    id: ambiente
+    attributes:
+      label: Browser e framework
+      placeholder: es. Chrome 140, Astro 7
