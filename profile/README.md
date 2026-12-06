@@ -11,6 +11,10 @@
   Gratuiti, senza dipendenze e senza richieste esterne.
 </p>
 
+## Standard aperto
+
+[`sitoanorma/data-legal`](https://github.com/sitoanorma/data-legal): attributi HTML (CC0) per marcare banner dei cookie, script bloccati fino al consenso, dati dell'azienda e moduli, così banner, scanner e agenti AI li riconoscono. Tutti i pacchetti qui sotto lo seguono.
+
 ## Pacchetti npm
 
 | Pacchetto | A cosa serve |
