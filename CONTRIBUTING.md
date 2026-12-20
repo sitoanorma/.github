@@ -8,4 +8,4 @@ Grazie per l'interesse. Ogni repository ha le sue istruzioni nel README; in gene
 4. Aggiorna README e CHANGELOG se cambi il comportamento o le opzioni.
 5. Scrivi testi e messaggi in italiano o in inglese, in modo chiaro e sobrio.
 
-Contribuendo accetti che il tuo codice sia distribuito con la licenza MIT del repository.
+Contribuendo accetti che il tuo codice sia distribuito con la licenza del repository e autorizzi Magazzini UFO a usarlo e distribuirlo anche con altre licenze, per esempio la GPL nel plugin WordPress. Il codice deve essere tuo.
