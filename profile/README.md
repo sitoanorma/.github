@@ -7,13 +7,13 @@
 <h1 align="center">SitoANorma</h1>
 
 <p align="center">
-  Strumenti per siti web italiani a norma: banner dei cookie, consenso, embed e moduli.<br>
-  Gratuiti, con codice visibile, senza dipendenze e senza richieste esterne.
+  Strumenti per i siti web italiani: banner dei cookie, consenso, embed e dati legali.<br>
+  Codice visibile, uso gratuito nei propri siti e in quelli dei clienti.
 </p>
 
 ## Standard aperto
 
-[`sitoanorma/data-legal`](https://github.com/sitoanorma/data-legal): attributi HTML (CC BY 4.0) per marcare banner dei cookie, script bloccati fino al consenso, dati dell'azienda e moduli, così banner, scanner e agenti AI li riconoscono. Tutti i pacchetti qui sotto lo seguono.
+[`sitoanorma/data-legal`](https://github.com/sitoanorma/data-legal): bozza pubblica 0.1 di attributi HTML (CC BY 4.0) per marcare banner dei cookie, script bloccati fino al consenso, dati dell'azienda e moduli, così banner, scanner e agenti AI li riconoscono. Tutti i pacchetti qui sotto lo seguono.
 
 ## Pacchetti npm
 
