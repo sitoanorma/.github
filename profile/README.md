@@ -35,5 +35,3 @@
 - Plugin WordPress: [sitoanorma.it/wordpress](https://sitoanorma.it/wordpress/?utm_source=github&utm_medium=org&utm_campaign=profile)
 
 Gli strumenti sono forniti così come sono, senza garanzia: verificare che un sito funzioni e sia conforme resta responsabilità di chi lo gestisce.
-
-Sviluppato da [Magazzini UFO](https://magazziniufo.it).
